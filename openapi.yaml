@@ -81,7 +81,11 @@ paths:
               properties:
                 record:
                   type: string
-                  description: The SRV record string to parse
+                  description: >-
+                    The SRV record string to parse. A full record set, one
+                    record per line, is accepted; the top-level fields describe
+                    the first record and records/priority_groups cover all of
+                    them
               required:
                 - record
 components:
