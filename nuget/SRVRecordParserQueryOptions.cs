@@ -11,7 +11,7 @@ namespace APIVerve.API.SRVRecordParser
     public class SRVRecordParserQueryOptions
     {
         /// <summary>
-        /// The SRV record string to parse
+        /// The SRV record string to parse. A full record set, one record per line, is accepted; the top-level fields describe the first record and records/priority_groups cover all of them
         /// </summary>
         [JsonProperty("record")]
         public string Record { get; set; }
