@@ -1,6 +1,6 @@
 name: apiverve_srvparser
 description: "SRV Record Parser analyzes DNS SRV records and extracts service location information including priority, weight, port, and target server details."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/srvparser?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/srvparser-api/tree/main/dart
 
